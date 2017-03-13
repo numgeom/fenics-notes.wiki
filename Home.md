@@ -12,7 +12,11 @@ The materials here were heavily borrowed from [the FEniCS Tutorial](https://feni
  - Multigrid methods
  - Topology optimization
 
-To get started, you need to set up FEniCS and Jupyter Notebook by following [the instructions here](wiki/Setup-Jupyter-Notebook-to-Use-FEniCS-Notes).
+To get started, you need to set up a few software packages. It is relatively simple and painless:
+ 1. Set up FEniCS and Jupyter Notebook by following the instructions [here](wiki/Setup-Jupyter-Notebook-to-Use-FEniCS-Notes).
+ 2. For proper rendering of LaTeX equations and theorems in the Jupyter Notebook, install `jupyter_latex_envs` by following the instructions [here](
+https://github.com/numgeom/fenics-notes/wiki/Useful-Add-ons-for-Jupyter-Notebook#install-latex-environments-jupyter_latex_envs).
+ 3. For professional 3-D visualization, you are highly recommended to install [ParaView](http://www.paraview.org/), which you can download at <http://www.paraview.org/download/>.
 
 To study the Notebooks, here is the recommended sequence:
  1. [Fundamentals - Poisson equations](https://github.com/numgeom/fenics-notes/blob/master/notebooks/poisson.ipynb)
