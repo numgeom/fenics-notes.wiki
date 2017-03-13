@@ -1,5 +1,3 @@
-# Useful Add-ons for Jupyter Notebook
-
 ## Install LaTeX Environments: [jupyter_latex_envs](https://pypi.python.org/pypi/jupyter_latex_envs)
 If you want to use numbered equations, theorems inside Jupyter Notebook, you might want to use the `jupyter_latex_envs` package for this purpose.
 
