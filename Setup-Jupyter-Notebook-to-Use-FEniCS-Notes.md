@@ -1,5 +1,3 @@
-# Setup Jupyter Notebook to use FEniCS Notes
-
 The `FEniCS Notes` requires FEniCS and some extensions of the Jupyter Notebook. The [default installation guide](https://fenicsproject.org/download/) for FEnics is too sketchy and overly simplified for our purpose. This guide provides some best practices in preparing FEniCS and Jupyter Notebook to use the fenics-notes.
 
 In general, it is the best to use FEniCS Notes on Linux or Mac. If you use Windows, some hints can be found at the end of this instruction.
