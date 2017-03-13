@@ -1,6 +1,16 @@
 # FEniCS Notes
 
-This project contains a collection of Jupyter Notebooks, which teaches how to use finite element methods to solve PDEs as well as linear systems using FEniCS. The material was mostly based on [the FEniCS Tutorial](https://fenicsproject.org/tutorial/) and [the FEniCS Book](https://fenicsproject.org/book/), but they have been reorganized for the teaching of a FEM course and for research in the NumGeom Group at Stony Brook University.
+This repository contains a collection of Jupyter Notebooks, which teaches how to use finite element methods to solve PDEs and to solve difficult linear systems from PDE discretizations using FEniCS. 
+
+The materials here were heavily borrowed from [the FEniCS Tutorial](https://fenicsproject.org/tutorial/) and [the FEniCS Book](https://fenicsproject.org/book/). However, they have been rearranged and expanded for teaching a FEM course and for the research in the NumGeom Group at Stony Brook University. These Notes will teach you the following: (**NOTE: these notebooks are still under construction.**)
+ - Fundamentals of finite element methods
+ - Modeling linear and nonlinear elasticity
+ - Solving incompressible Navier-stokes equations
+ - Generating complicated meshes for FEniCS and specifying boundary conditions
+ - Selecting iterative solvers linear systems from FEniCS
+ - Fluid-structure interaction
+ - Multigrid methods
+ - Topology optimization
 
 To get started, you need to set up FEniCS and Jupyter Notebook by following [the instructions here](wiki/Setup-Jupyter-Notebook-to-Use-FEniCS-Notes).
 
