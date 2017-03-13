@@ -18,4 +18,4 @@ jupyter nbextension install --user https://bitbucket.org/ipre/calico/downloads/c
 jupyter nbextension install --user https://bitbucket.org/ipre/calico/downloads/calico-cell-tools-1.0.zip
 jupyter nbextension enable --user calico-spell-check
 ```
-Now start a new python notebook. If everything goes well, you should see a new “check” (v) icon at the end of the toolbar. ( (Thanks to [this blog](http://www.simulkade.com/posts/2015-04-07-spell-checking-in-jupyter-notebooks.html#) for the instructions.)
+Now start a new python notebook. If everything goes well, you should see a new “check” (v) icon at the end of the toolbar.  (Thanks to [this blog](http://www.simulkade.com/posts/2015-04-07-spell-checking-in-jupyter-notebooks.html#) for the instructions.)
