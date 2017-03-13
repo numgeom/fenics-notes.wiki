@@ -1,5 +1,3 @@
-# FEniCS Notes
-
 This repository contains a collection of Jupyter Notebooks, which teaches how to use finite element methods to solve PDEs and to solve difficult linear systems from PDE discretizations using FEniCS. 
 
 The materials here were heavily borrowed from [the FEniCS Tutorial](https://fenicsproject.org/tutorial/) and [the FEniCS Book](https://fenicsproject.org/book/). However, they have been rearranged and expanded for teaching a FEM course and for the research in the NumGeom Group at Stony Brook University. These Notes will teach you the following: (**NOTE: these notebooks are still under construction.**)
